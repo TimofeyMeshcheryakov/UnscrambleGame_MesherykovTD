@@ -5,6 +5,7 @@
 Разработать игру с подсчётом очков, которая не теряет данные при повороте экрана.
 
 ## Технологии
+
 ### UI-фреймворк
 Jetpack Compose - declarative UI toolkit для Android. Используются `@Composable` функции (`GameScreen`, `GameStatus`), модификаторы (`Modifier`), состояния (`collectAsState`, `mutableStateOf`) и layouts (`Column`, `Row`, `Box`).
 ### Material Design 3
